@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&family=Caveat:wght@400..700&family=Lexend:wght@100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.zapatos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 18px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.modelo {
+    width: calc(50% - 4px);
+}
+
+.modelo img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    margin-top: 8px;
+}
+
+/*-------------------------Letras------------------------------*/
+.modelo p {
+    font-size: 15px;
+    margin-top: 4px;
+    font-family: 'Lexend', sans-serif;
+}
+
+.modelo .precio {
+    font-weight: bold;
+}
+
+
+/*-------------------------RESPONSIVE------------------------------*/
+@media (min-width: 768px) {
+    .modelo {
+        width: calc(33.3% - 6px);
+    }
+}
+
+
+/*-------------------------RESPONSIVE------------------------------*/
+@media (min-width: 960px) {
+    .modelo {
+        width: calc(25% - 6px);
+    }
+}
